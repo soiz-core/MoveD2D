@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoveD2D — Copy folder giữa các Google Drive</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;background:#f3f1ea;color:#12211b;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:36px;margin:0 0 6px;letter-spacing:-.02em}
+  .tag{color:#0e7a55;font-weight:700;margin:0 0 20px}
+  .card{background:#fffdf8;border:1px solid #ddd8c8;border-radius:16px;padding:20px 22px;margin:16px 0}
+  h2{font-size:18px;margin:0 0 8px}
+  ul{margin:8px 0;padding-left:20px}
+  a{color:#0e7a55;font-weight:600}
+  footer{margin-top:28px;padding-top:14px;border-top:1px solid #ddd8c8;font-size:13.5px;color:#5b6b62;display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+  .links{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>MoveD2D</h1>
+  <p class="tag">Copy folder từ Google Drive này sang Google Drive khác — không cần mở Colab.</p>
+
+  <div class="card">
+    <h2>MoveD2D làm gì?</h2>
+    <p>MoveD2D là công cụ nội bộ giúp sao chép nguyên cây thư mục giữa hai folder Google Drive. Người dùng dán link folder nguồn và link folder đích, bấm chạy — toàn bộ việc copy diễn ra phía server thông qua Google Drive API, file không tải xuống thiết bị của người dùng rồi tải lên lại.</p>
+    <ul>
+      <li>Mỗi người <b>đăng nhập bằng tài khoản Google của chính mình</b> — quyền truy cập và hạn mức (quota) tính theo đúng tài khoản đó.</li>
+      <li>App chỉ thao tác với <b>file và folder mà tài khoản đó vốn đã xem/ghi được</b>, và chỉ trong phạm vi folder người dùng tự chọn.</li>
+      <li>Job chạy nền phía server: đóng app thì job vẫn tiếp tục, mở lại xem được tiến trình và log.</li>
+      <li>App phục vụ một <b>nhóm nhỏ nội bộ</b> (có danh sách email được cấp quyền), không phải dịch vụ công cộng.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Chính sách &amp; điều khoản</h2>
+    <p>Trước khi đăng nhập, mời bạn đọc cách MoveD2D xử lý dữ liệu và điều khoản sử dụng:</p>
+    <div class="links">
+      <a href="privacy.html">Chính sách quyền riêng tư (Privacy Policy)</a>
+      <a href="terms.html">Điều khoản sử dụng (Terms of Service)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Liên hệ</h2>
+    <p>Mọi câu hỏi về app, quyền truy cập hoặc yêu cầu xoá dữ liệu: <a href="mailto:soiz.core@gmail.com">soiz.core@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <span>MoveD2D</span>
+    <span>Liên hệ: <a href="mailto:soiz.core@gmail.com">soiz.core@gmail.com</a></span>
+  </footer>
+</div>
+</body>
+</html>

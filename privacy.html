@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư — MoveD2D</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;background:#f3f1ea;color:#12211b;line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+  .sub{color:#5b6b62;margin:0 0 4px}
+  .date{color:#5b6b62;font-size:14px;margin:0 0 20px}
+  h2{font-size:17px;margin:22px 0 6px}
+  p,li{font-size:15px}
+  ul{margin:6px 0;padding-left:20px}
+  a{color:#0e7a55;font-weight:600}
+  footer{margin-top:28px;padding-top:14px;border-top:1px solid #ddd8c8;font-size:13.5px;color:#5b6b62;display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Chính sách quyền riêng tư — MoveD2D</h1>
+  <p class="sub">Privacy Policy for MoveD2D, a small internal tool that copies folders between Google Drive accounts.</p>
+  <p class="date">Ngày có hiệu lực: 03/12/2026</p>
+
+  <h2>1. MoveD2D truy cập dữ liệu gì?</h2>
+  <ul>
+    <li><b>Thông tin tài khoản Google</b> (email, tên, ảnh đại diện cơ bản) — dùng để đăng nhập và kiểm tra email có nằm trong danh sách được cấp quyền sử dụng app (whitelist) hay không.</li>
+    <li><b>File và folder trên Google Drive</b> — chỉ để liệt kê nội dung và sao chép đúng những folder mà chính người dùng chọn làm nguồn và đích. Việc sao chép được thực hiện qua Google Drive API bằng quyền của tài khoản người dùng đó.</li>
+  </ul>
+
+  <h2>2. MoveD2D lưu trữ gì?</h2>
+  <ul>
+    <li><b>Refresh token đã mã hoá</b> trên server — để job copy chạy nền có thể tiếp tục khi người dùng đã đóng app. Token được mã hoá trước khi lưu và chỉ dùng để gọi Drive API thay mặt chính người dùng đó.</li>
+    <li><b>Trạng thái và log của job</b> (folder nguồn/đích, số file đã copy / bỏ qua / lỗi, dung lượng, thời gian) — để người dùng mở lại xem tiến trình và đối chiếu kết quả.</li>
+  </ul>
+  <p>MoveD2D <b>không tải nội dung file về server để lưu trữ</b>: file được sao chép trực tiếp từ Drive sang Drive thông qua Google Drive API.</p>
+
+  <h2>3. MoveD2D không bao giờ làm gì?</h2>
+  <ul>
+    <li>Không bán dữ liệu của người dùng, dưới bất kỳ hình thức nào.</li>
+    <li>Không chia sẻ dữ liệu với bên thứ ba, trừ chính các dịch vụ của Google và Cloudflare mà app chạy trên đó (theo đúng chức năng đã mô tả).</li>
+    <li>Không đọc, không liệt kê, không sao chép bất kỳ file nào nằm ngoài folder nguồn và folder đích mà người dùng đã chọn.</li>
+    <li>Không dùng dữ liệu Drive cho quảng cáo, huấn luyện mô hình, hay bất kỳ mục đích nào khác ngoài việc copy folder theo yêu cầu của người dùng.</li>
+  </ul>
+
+  <h2>4. Thu hồi quyền và xoá dữ liệu</h2>
+  <p>Người dùng có thể thu hồi quyền truy cập của MoveD2D bất cứ lúc nào tại trang quản lý quyền của tài khoản Google: <b>myaccount.google.com → Bảo mật → Quyền truy cập của bên thứ ba (Third-party access)</b>, chọn MoveD2D và bấm thu hồi. Sau khi thu hồi, app không còn gọi được Drive API bằng tài khoản đó.</p>
+  <p>Để yêu cầu xoá refresh token và log job đã lưu trên server của app, gửi email tới <a href="mailto:soiz.core@gmail.com">soiz.core@gmail.com</a> từ chính địa chỉ email đã đăng nhập — yêu cầu sẽ được xử lý và xác nhận lại qua email.</p>
+
+  <h2>5. Liên hệ</h2>
+  <p>Mọi câu hỏi về chính sách này: <a href="mailto:soiz.core@gmail.com">soiz.core@gmail.com</a></p>
+
+  <p><a href="index.html">← Về trang chủ MoveD2D</a> · <a href="terms.html">Điều khoản sử dụng</a></p>
+
+  <footer>
+    <span>MoveD2D</span>
+    <span>Liên hệ: <a href="mailto:soiz.core@gmail.com">soiz.core@gmail.com</a></span>
+  </footer>
+</div>
+</body>
+</html>
